@@ -1,0 +1,19 @@
+{
+  "name": "edge-site-template",
+  "version": "1.0.0",
+  "description": "Minimal Netlify Edge Function site template for connecting to a permitted backend service",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required'"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  },
+  "keywords": [
+    "netlify",
+    "edge-functions",
+    "site-template"
+  ]
+}
